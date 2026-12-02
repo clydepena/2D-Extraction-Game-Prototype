@@ -22,8 +22,8 @@
             "type": "java",
             "name": "MAIN LAUNCH",
             "request": "launch",
-            "mainClass": "Main",
-            "projectName": "app",
+            "mainClass": "main",
+            "projectName": "main",
             "vmArgs": "-enableassertions",
             "args": "java.library.path=app/libs"
         }

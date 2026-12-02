@@ -1,6 +1,6 @@
 import game.Window;
 
-public class main {
+public class Main {
 
     /* TODO:
      * 
